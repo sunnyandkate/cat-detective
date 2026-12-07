@@ -33,6 +33,6 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
-          server-dir: /projects/catdetective/
+          server-dir: /public_html/projects/catdetective/
           protocol: ftps
           timeout: 60000
