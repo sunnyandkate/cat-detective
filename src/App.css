@@ -43,12 +43,13 @@ body {
 .masthead {
   position: relative;
   background: var(--newsprint);
-  border: 3px double var(--espresso);
-  border-radius: 4px;
+  border: 8px double var(--espresso);
   padding: 18px 110px;
   text-align: center;
-  box-shadow: 0 6px 16px rgba(43, 33, 24, 0.18);
   margin-bottom: 24px;
+  border-radius: 2px !important;  
+  box-shadow: 4px 4px 0px #5c4938 !important;
+  
 }
 
 .masthead h1 {
@@ -155,6 +156,9 @@ body {
     8px 8px 0 var(--wood-trim),
     0 10px 18px rgba(43, 33, 24, 0.2);
   transition: transform 0.14s ease;
+    border-radius: 2px !important;
+  border: 2px solid var(--espresso-soft) !important;
+ 
 }
 
 .pile:hover {
@@ -257,7 +261,7 @@ body {
 .win-banner {
   margin-top: 16px;
   padding: 18px 20px;
-  background: var(--newsprint);
+  background: var(--newsprint-edge);
   border: 2px solid var(--antique-gold);
   border-radius: 6px;
   text-align: center;
@@ -320,6 +324,9 @@ body {
   cursor: pointer;
   box-shadow: 0 4px 10px rgba(43, 33, 24, 0.15);
   transition: transform 0.12s ease;
+   border-radius: 2px !important;
+
+  box-shadow: 4px 4px 0px #5c4938 !important;
 }
 
 .case-btn small {
@@ -420,4 +427,130 @@ body {
     width: 54px;
     height: 54px;
   }
+}
+
+/********************************************************************/
+
+.pile-tag,
+.accuse-btn,
+.case-btn small,
+.rail-label,
+.info-badge,
+.modal-card h2 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.desk-surface,
+.red-yarn-bar,
+.feedback-msg,
+.win-banner,
+.modal-card {
+  border-radius: 2px !important;
+  border: 2px solid #2b2118 !important;
+  box-shadow: 4px 4px 0px #5c4938 !important;
+}
+
+.pile-tag {
+  border-radius: 0px !important;
+  border: 1px solid #2b2118;
+  background: #dfd0b8;
+}
+
+.accuse-btn {
+  border-radius: 2px !important;
+  border: 2px solid #2b2118 !important;
+  box-shadow: 3px 3px 0px #2b2118 !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.accuse-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #2b2118 !important;
+}
+
+.app-wrapper::after {
+  content: "[ CASE DESK // ARCHIVE 01 ]";
+  position: fixed;
+  right: 18px;
+  bottom: 14px;
+  font-family: "Lucida Console", Monaco, "Courier New", monospace;
+  font-weight: 700;
+  font-size: 11px;
+  color: #5c4938;
+  background: #fbf8f1;
+  border: 2px solid #2b2118;
+  box-shadow: 3px 3px 0px #5c4938;
+  padding: 6px 10px;
+  pointer-events: none;
+}
+
+.piles-row .pile:nth-child(1) {
+  background: #f3e4c6 !important;
+  transform: rotate(-1.2deg);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.piles-row .pile:nth-child(1):hover {
+  transform: rotate(0deg) translateY(-3px);
+}
+
+.piles-row .pile:nth-child(1) .suspect-avatar {
+  background: #fffdf8;
+  border: 3px solid #2b2118 !important;
+  box-shadow: 3px 3px 0px #8c735b;
+  padding: 6px;
+}
+.piles-row .pile:nth-child(2) {
+  background-color: #fcfaf2 !important;
+  background-image:
+    linear-gradient(90deg, transparent 22px, rgba(185, 62, 52, 0.35) 22px, rgba(185, 62, 52, 0.35) 24px, transparent 24px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 27px,
+      rgba(92, 128, 168, 0.25) 28px
+    ) !important;
+  transform: rotate(0.8deg);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.piles-row .pile:nth-child(2):hover {
+  transform: rotate(0deg) translateY(-3px);
+}
+
+.piles-row .pile:nth-child(3) {
+  position: relative;
+  background: #f7eed6 !important;
+  border-style: dashed !important;
+  transform: rotate(-0.6deg);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.piles-row .pile:nth-child(3):hover {
+  transform: rotate(0deg) translateY(-3px);
+}
+
+.piles-row .pile:nth-child(3)::after {
+  content: "EVIDENCE";
+  position: absolute;
+  bottom: 34px;
+  right: 14px;
+  color: #a63228;
+  border: 2px solid #a63228;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  transform: rotate(-7deg);
+  opacity: 0.85;
+  pointer-events: none;
+}
+.piles-row .pile:nth-child(1) .suspect-avatar {
+  border-radius: 2px !important;
+  background: #fffdf8;
+  border: 3px solid #2b2118 !important;
+  box-shadow: 3px 3px 0px #8c735b;
+  padding: 6px;
 }

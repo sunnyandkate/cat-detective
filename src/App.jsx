@@ -175,7 +175,7 @@ useEffect(() => {
       {isInfoOpen && (
         <div className="modal-backdrop" onClick={() => setIsInfoOpen(false)}>
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>
-            <h2>🐱 Detective Handbook</h2>
+            <h2>Detective Handbook</h2>
             <p>
               Flip through the 3 paper piles on the desk, spot contradictions
               between alibis and clues, and accuse the guilty suspect!
